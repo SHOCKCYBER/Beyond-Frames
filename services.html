@@ -1,0 +1,729 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BEYOND FRAMES | Photography, Videography, Cinematography & Post-Production</title>
+  <meta name="description" content="Official portfolio of Beyond Frames - Cinematic filmmaking, high-end photography, commercial video production, and color grading services.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/logo/beyond-frames-official-logo.jpg">
+  
+  <!-- Google Fonts: Editorial Serif + Techy Camera Monospace + Clean Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#040406',
+              dark: '#08080c',
+              card: '#0d0d14',
+              gold: '#d4af37',
+              goldLight: '#f5cf70',
+              goldDark: '#a17f22',
+              silver: '#f1f5f9',
+              cyan: '#38bdf8',
+              amber: '#f59e0b',
+              crimson: '#ef4444',
+            }
+          },
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['Cinzel', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-brand-black text-slate-100 font-body selection:bg-brand-gold selection:text-black">
+
+  <!-- Camera Shutter Flash Optical Pulse -->
+  <div id="camera-shutter-flash" class="camera-shutter-flash"></div>
+
+
+
+  <!-- Camera Monitor Scanline Sweep -->
+  <div class="camera-scanline"></div>
+
+  <!-- Cinematic Subtle Film Grain Texture -->
+  <div class="film-grain"></div>
+
+  <!-- =========================================================================
+       NAVIGATION BAR
+       ========================================================================= -->
+  <!-- =========================================================================
+       NAVIGATION BAR
+       ========================================================================= -->
+  <header id="main-navbar" class="fixed top-0 left-0 w-full z-40 nav-glass">
+    <div class="w-full px-4 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-3.5 group">
+        <div class="focus-bracket w-12 h-12 rounded-xl overflow-hidden border border-brand-gold/60 shadow-xl shadow-brand-gold/25 shrink-0 bg-black flex items-center justify-center p-0.5">
+          <img src="assets/logo/beyond-frames-official-logo.jpg" alt="Beyond Frames" class="brand-logo-img w-full h-full object-cover rounded-lg transition-transform duration-500 group-hover:scale-110">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-serif font-bold text-base tracking-[0.22em] text-white group-hover:text-brand-gold transition-colors">
+            BEYOND <span class="text-brand-gold">FRAMES</span>
+          </span>
+          <span class="text-[7.5px] font-semibold tracking-[0.25em] text-slate-400 uppercase -mt-0.5">
+            Photography &bull; Videography &bull; Editing
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden xl:flex items-center gap-6 text-xs font-medium tracking-wider uppercase">
+        <a href="index.html" class="text-slate-300 hover:text-brand-gold transition-colors duration-200">Home</a>
+        <a href="portfolio.html" class="text-slate-300 hover:text-brand-gold transition-colors duration-200">Portfolio</a>
+        <a href="commercial.html" class="text-slate-300 hover:text-brand-gold transition-colors duration-200">Commercial</a>
+        <a href="services.html" class="text-brand-gold font-bold border-b border-brand-gold pb-0.5">Services & Pricing</a>
+        <a href="about.html" class="text-slate-300 hover:text-brand-gold transition-colors duration-200">About & Gear</a>
+        <a href="contact.html" class="text-slate-300 hover:text-brand-gold transition-colors duration-200">Contact</a>
+      </nav>
+
+      <!-- Right Corner: Book Session & Mobile Toggle -->
+      <div class="flex items-center gap-3 sm:gap-4">
+        <a href="contact.html" class="px-5 sm:px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-gold text-brand-black hover:bg-brand-goldLight transition-all duration-300 shadow-lg shadow-brand-gold/25 flex items-center gap-2 hover:scale-105 active:scale-95">
+          <span>Book Session</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-toggle" class="xl:hidden text-slate-200 hover:text-brand-gold p-2 transition-colors" aria-label="Toggle Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-brand-dark/95 border-b border-white/10 px-6 py-6 space-y-4">
+      <a href="index.html" class="block text-base font-medium nav-link text-slate-200 hover:text-brand-gold">Home</a>
+      <a href="portfolio.html" class="block text-base font-medium nav-link text-slate-200 hover:text-brand-gold">Portfolio (18 Frames)</a>
+      <a href="commercial.html" class="block text-base font-medium nav-link text-slate-200 hover:text-brand-gold">Commercial & Video Editing</a>
+      <a href="services.html" class="block text-base font-medium nav-link text-brand-gold font-bold">Services & Spec Builder</a>
+      <a href="about.html" class="block text-base font-medium nav-link text-slate-200 hover:text-brand-gold">About Director & Gear Locker</a>
+      <a href="contact.html" class="block text-base font-medium nav-link text-slate-200 hover:text-brand-gold">Contact & Inquiries</a>
+      <div class="pt-4 border-t border-white/10 flex flex-col gap-3">
+        <a href="contact.html" class="w-full text-center text-xs font-bold uppercase tracking-wider py-3 rounded-full bg-brand-gold text-brand-black">
+          Book Session
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header Banner -->
+  <section class="pt-32 pb-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center border-b border-white/10">
+    <div class="inline-flex items-center gap-2 text-xs font-mono tracking-widest uppercase text-brand-gold mb-3">
+      <i data-lucide="sparkles" class="w-4 h-4"></i>
+      <span>Tailored Production Tiers &bull; Custom Spec Builder</span>
+    </div>
+    <h1 class="font-serif text-4xl sm:text-6xl font-bold text-white tracking-wide">
+      SERVICES & <span class="gold-gradient-text">PACKAGES</span>
+    </h1>
+    <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mt-4 leading-relaxed">
+      From high-end brand commercials to royal wedding cinematography and precision DaVinci color grading. Explore our disciplines or configure your custom production specification in real-time.
+    </p>
+  </section>
+
+  <section id="services" class="py-24 bg-brand-dark/70 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brand-gold">
+          <i data-lucide="briefcase" class="w-4 h-4"></i>
+          <span>Production Packages</span>
+        </div>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-wide text-white">
+          INVESTMENT & <span class="gold-gradient-text">PACKAGES</span>
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base">
+          Tailored production options designed to maximize brand value, viewer engagement, and visual excellence.
+        </p>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+        
+        <!-- PACKAGE 1: Basic Plan -->
+        <div class="service-card flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-widest text-brand-gold mb-2">Essential Package</div>
+            <h3 class="font-display text-2xl font-bold text-white">Basic Plan</h3>
+            <p class="text-xs text-slate-400 mt-2 mb-6">
+              Complete professional event coverage with dual-angle cinema capture, dynamic gimbal motion, and dedicated lighting setup.
+            </p>
+            <div class="text-3xl font-extrabold font-display text-brand-gold mb-6">
+              Starts From ₹8,000
+            </div>
+
+            <ul class="space-y-3 text-xs sm:text-sm text-slate-300 border-t border-white/10 pt-6">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>1 Canon R Series</strong> Professional Camera</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>1 iPhone 16 Pro Max</strong> With Gimbal</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>1 Porta Light</strong></span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>1 Godox LC500</strong> Light</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>Full Event Coverage</strong></span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>1 Edited Video</strong> (Color-Graded Master)</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-8">
+            <a href="https://api.whatsapp.com/send?phone=919892967174&text=Hi%20Abrar%2C%20I%20am%20interested%20in%20booking%20the%20Basic%20Plan%20(Starts%20From%20%E2%82%B98%2C000)%20for%20my%20event." target="_blank" rel="noopener" class="w-full block text-center py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider bg-white/10 hover:bg-brand-gold hover:text-brand-black text-white transition-all font-semibold">
+              Book Basic Plan
+            </a>
+          </div>
+        </div>
+
+        <!-- PACKAGE 2: Professional Plan (POPULAR HIGHLIGHT) -->
+        <div class="service-card flex flex-col justify-between border-brand-gold/60 relative bg-brand-card shadow-2xl">
+          <!-- Popular Pill -->
+          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-brand-gold text-brand-black shadow-lg">
+            Most Popular
+          </div>
+
+          <div>
+            <div class="text-xs font-bold uppercase tracking-widest text-brand-gold mb-2">Cinematic Excellence</div>
+            <h3 class="font-display text-2xl font-bold text-white">Professional Plan</h3>
+            <p class="text-xs text-slate-400 mt-2 mb-6">
+              Advanced multi-camera cinematic production with dual gimbals, enhanced lighting, and multiple edited deliverables.
+            </p>
+            <div class="text-3xl font-extrabold font-display text-brand-gold mb-6">
+              Starts From ₹15,000
+            </div>
+
+            <ul class="space-y-3 text-xs sm:text-sm text-slate-300 border-t border-white/10 pt-6">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>1 Sony A7 Mark IV</strong> With Gimbal</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>1 Canon R Series</strong> Camera</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>1 iPhone 16 Pro Max</strong> With Gimbal</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>2 Porta Lights</strong> (Dual Setup)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>Godox LC500</strong> Light</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>Full Event Coverage</strong></span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>3 Edited Videos</strong> (Master Deliverables)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="sparkles" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span class="text-brand-gold font-medium"><strong>Customizations Are Possible</strong></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-8">
+            <a href="https://api.whatsapp.com/send?phone=919892967174&text=Hi%20Abrar%2C%20I%20am%20interested%20in%20booking%20the%20Professional%20Plan%20(Starts%20From%20%E2%82%B915%2C000)%20for%20my%20event." target="_blank" rel="noopener" class="w-full block text-center py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider bg-brand-gold text-brand-black hover:bg-brand-goldLight transition-all shadow-lg shadow-brand-gold/25 font-bold">
+              Book Professional Plan
+            </a>
+          </div>
+        </div>
+
+        <!-- PACKAGE 3: Custom Plan -->
+        <div class="service-card flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Tailored Production</div>
+            <h3 class="font-display text-2xl font-bold text-white">Custom Plan</h3>
+            <p class="text-xs text-slate-400 mt-2 mb-6">
+              The ultimate personalized package tailored to your exact event scale, featuring multi-cam cinema rigs, drone aerials, and full post-production.
+            </p>
+            <div class="text-3xl font-extrabold font-display text-brand-gold mb-6">
+              Custom Quote <span class="text-xs font-normal text-slate-400">/ as per your needs</span>
+            </div>
+
+            <ul class="space-y-3 text-xs sm:text-sm text-slate-300 border-t border-white/10 pt-6">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>Multi-Cam Setup</strong> (Sony A7 IV + Canon R Series)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>4K Drone Aerials</strong> Cinematography</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>iPhone 16 Pro Max</strong> With Gimbals & Sliders</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>Full Lighting Setup</strong> (Porta, Sharpy & LC500 Lights)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>Wireless Audio Setup</strong> (Godox / Rode Wireless Mics)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>Full Event or Multi-Day</strong> Coverage</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span><strong>Multiple Edited Videos</strong> + 4K Teaser & Social Cuts</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="sparkles" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                <span class="text-brand-gold font-medium"><strong>100% Fully Customizable</strong> As Per Your Budget</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-8">
+            <a href="https://api.whatsapp.com/send?phone=919892967174&text=Hi%20Abrar%2C%20I%20am%20interested%20in%20creating%20a%20Custom%20Plan%20tailored%20for%20my%20event." target="_blank" rel="noopener" class="w-full block text-center py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider bg-white/10 hover:bg-brand-gold hover:text-brand-black text-white transition-all font-semibold">
+              Build Custom Plan
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       CREATIVE PROCESS / WORKFLOW
+       ========================================================================= -->
+  <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+      <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brand-gold">
+        <i data-lucide="git-commit" class="w-4 h-4"></i>
+        <span>Seamless Workflow</span>
+      </div>
+      <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-wide text-white">
+        THE <span class="gold-gradient-text">BEYOND FRAMES</span> PROCESS
+      </h2>
+      <p class="text-slate-300 text-sm sm:text-base">
+        A structured, stress-free creative journey from raw idea to unforgettable master screen.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      
+      <div class="relative p-6 rounded-2xl bg-brand-card border border-white/10">
+        <div class="text-4xl font-extrabold font-display text-brand-gold/30 mb-4">01</div>
+        <h3 class="font-display font-bold text-lg text-white mb-2">Discovery & Vision</h3>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          We align on your story, moodboards, shot-lists, location scouting, casting, and aesthetic goals.
+        </p>
+      </div>
+
+      <div class="relative p-6 rounded-2xl bg-brand-card border border-white/10">
+        <div class="text-4xl font-extrabold font-display text-brand-gold/30 mb-4">02</div>
+        <h3 class="font-display font-bold text-lg text-white mb-2">The Production</h3>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          Lights, camera, cinema. Executed with top-tier camera rigs, precision lighting, and flawless direction.
+        </p>
+      </div>
+
+      <div class="relative p-6 rounded-2xl bg-brand-card border border-white/10">
+        <div class="text-4xl font-extrabold font-display text-brand-gold/30 mb-4">03</div>
+        <h3 class="font-display font-bold text-lg text-white mb-2">Post & Color Grade</h3>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          Editorial cut, sound design, music licensing, and Hollywood-grade DaVinci Resolve color grading.
+        </p>
+      </div>
+
+      <div class="relative p-6 rounded-2xl bg-brand-card border border-white/10">
+        <div class="text-4xl font-extrabold font-display text-brand-gold/30 mb-4">04</div>
+        <h3 class="font-display font-bold text-lg text-white mb-2">Master Delivery</h3>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          Flawless 4K ProRes masters, social media vertical cuts, high-res photo albums, and archive storage.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="spec-builder" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
+    
+    <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+      <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brand-gold">
+        <i data-lucide="cpu" class="w-4 h-4"></i>
+        <span>Director-Level Production Configurator</span>
+      </div>
+      <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-wide text-white">
+        BUILD YOUR CUSTOM <span class="gold-gradient-text">PRODUCTION PACKAGE</span>
+      </h2>
+      <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+        Select your project genre, shooting timeline, camera arsenal, and delivery requirements. 
+        Our system compiles a technical manifest directly for Director review with zero upfront commitment.
+      </p>
+    </div>
+
+    <!-- Main Configurator Layout -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      
+      <!-- Left Column: Configurator Steps (8 Cols) -->
+      <div class="lg:col-span-7 xl:col-span-8 space-y-8">
+        
+        <!-- Step 1: Project Discipline -->
+        <div class="p-6 rounded-2xl bg-brand-card/80 border border-white/10 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono uppercase tracking-wider text-brand-gold flex items-center gap-2">
+              <span class="w-5 h-5 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center text-[10px] font-bold">01</span>
+              <span>Project Discipline / Genre</span>
+            </span>
+            <span class="text-[10px] font-mono text-slate-400">SELECT ONE</span>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-1" id="config-genre-group">
+            <button class="spec-chip active" data-genre="Brand Commercial & Corporate Film">
+              <i data-lucide="briefcase" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Brand Commercial</span>
+            </button>
+            <button class="spec-chip" data-genre="Music Video & Visual Art">
+              <i data-lucide="music" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Music Video</span>
+            </button>
+            <button class="spec-chip" data-genre="Wedding Cinema & Pre-Wedding Film">
+              <i data-lucide="heart" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Wedding Cinema</span>
+            </button>
+            <button class="spec-chip" data-genre="Fashion & Editorial Photography">
+              <i data-lucide="camera" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Fashion & Editorial</span>
+            </button>
+            <button class="spec-chip" data-genre="High-Retention Video Editing & Color Grade">
+              <i data-lucide="scissors" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Video Editing & Color</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 2: Production Scale & Duration -->
+        <div class="p-6 rounded-2xl bg-brand-card/80 border border-white/10 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono uppercase tracking-wider text-brand-gold flex items-center gap-2">
+              <span class="w-5 h-5 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center text-[10px] font-bold">02</span>
+              <span>Production Scale & Shooting Schedule</span>
+            </span>
+            <span class="text-[10px] font-mono text-slate-400">SELECT ONE</span>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-1" id="config-scale-group">
+            <button class="spec-chip" data-scale="Half-Day Shoot (Up to 4-5 Hours)">
+              <i data-lucide="clock" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Half-Day (4–5 Hrs)</span>
+            </button>
+            <button class="spec-chip active" data-scale="Full-Day Intensive Production (8-10 Hours)">
+              <i data-lucide="sun" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Full-Day (8–10 Hrs)</span>
+            </button>
+            <button class="spec-chip" data-scale="Multi-Day Feature Campaign (2+ Days)">
+              <i data-lucide="calendar-days" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Multi-Day Campaign (2+ Days)</span>
+            </button>
+            <button class="spec-chip" data-scale="Remote Post-Production Suite Only">
+              <i data-lucide="monitor" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Post-Production Suite Only</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 3: Studio Gear & Cinema Arsenal (Multi-Select) -->
+        <div class="p-6 rounded-2xl bg-brand-card/80 border border-white/10 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono uppercase tracking-wider text-brand-gold flex items-center gap-2">
+              <span class="w-5 h-5 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center text-[10px] font-bold">03</span>
+              <span>Camera, Lighting & Audio Setup</span>
+            </span>
+            <span class="text-[10px] font-mono text-slate-400">SELECT MULTIPLE</span>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-1" id="config-gear-group">
+            <button class="spec-chip active" data-gear-item="4K Cinema Rig">
+              <i data-lucide="video" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>4K Cinema Rig</span>
+            </button>
+            <button class="spec-chip active" data-gear-item="4K Drone Aerials">
+              <i data-lucide="plane" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>4K Drone Aerials</span>
+            </button>
+            <button class="spec-chip active" data-gear-item="Studio Lighting Rig">
+              <i data-lucide="sun-medium" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Studio Lighting Rig</span>
+            </button>
+            <button class="spec-chip active" data-gear-item="Wireless Studio Mics">
+              <i data-lucide="mic" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Wireless Mic Audio</span>
+            </button>
+            <button class="spec-chip" data-gear-item="Gimbal & Slider Motion">
+              <i data-lucide="move" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Gimbal & Slider Motion</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 4: Master Deliverables (Multi-Select) -->
+        <div class="p-6 rounded-2xl bg-brand-card/80 border border-white/10 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono uppercase tracking-wider text-brand-gold flex items-center gap-2">
+              <span class="w-5 h-5 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center text-[10px] font-bold">04</span>
+              <span>Master Deliverables & Formats</span>
+            </span>
+            <span class="text-[10px] font-mono text-slate-400">SELECT MULTIPLE</span>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-1" id="config-deliv-group">
+            <button class="spec-chip active" data-deliv-item="Full 4K Cinema Film">
+              <i data-lucide="film" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Full 4K Cinema Film</span>
+            </button>
+            <button class="spec-chip active" data-deliv-item="Vertical Reels Pack (3-5 Cuts)">
+              <i data-lucide="smartphone" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Vertical Reels Pack (3-5 Cuts)</span>
+            </button>
+            <button class="spec-chip" data-deliv-item="High-Res Graded Stills Album">
+              <i data-lucide="image" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Graded Stills Album</span>
+            </button>
+            <button class="spec-chip" data-deliv-item="60s Cinematic Teaser Trailer">
+              <i data-lucide="play-circle" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>60s Teaser Trailer</span>
+            </button>
+            <button class="spec-chip" data-deliv-item="DaVinci Studio Raw Color Grade">
+              <i data-lucide="palette" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>DaVinci Studio Grade</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 5: Location in Maharashtra -->
+        <div class="p-6 rounded-2xl bg-brand-card/80 border border-white/10 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono uppercase tracking-wider text-brand-gold flex items-center gap-2">
+              <span class="w-5 h-5 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center text-[10px] font-bold">05</span>
+              <span>Shoot Location in Maharashtra</span>
+            </span>
+            <span class="text-[10px] font-mono text-slate-400">SELECT CITY</span>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-1" id="config-location-group">
+            <button class="spec-chip active" data-location="Mumbai / Navi Mumbai / Thane">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Mumbai / Navi Mumbai</span>
+            </button>
+            <button class="spec-chip" data-location="Pune / PCMC Region">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Pune / PCMC</span>
+            </button>
+            <button class="spec-chip" data-location="Nashik / Aurangabad">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>Nashik / Aurangabad</span>
+            </button>
+            <button class="spec-chip" data-location="All Over Maharashtra / Outstation">
+              <i data-lucide="navigation" class="w-3.5 h-3.5 chip-icon"></i>
+              <span>All Over Maharashtra</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Live Production Manifest Card (4-5 Cols Sticky) -->
+      <div class="lg:col-span-5 xl:col-span-4 sticky top-28 space-y-4">
+        
+        <div class="manifest-card p-6 rounded-2xl space-y-5">
+          
+          <!-- Manifest Header -->
+          <div class="flex items-center justify-between pb-4 border-b border-white/10">
+            <div class="flex items-center gap-2 font-mono text-xs text-brand-gold">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+              <span class="font-bold">MANIFEST: BF-SPEC-PRODUCTION</span>
+            </div>
+            <span class="px-2 py-0.5 rounded bg-brand-gold/15 border border-brand-gold/30 text-[9px] font-mono uppercase text-brand-gold font-bold">READY</span>
+          </div>
+
+          <!-- Manifest Live Readout Fields -->
+          <div class="space-y-3 font-mono text-xs">
+            <div>
+              <div class="text-[10px] text-slate-400 uppercase tracking-wider">01. Selected Discipline</div>
+              <div id="manifest-genre" class="text-white font-bold mt-0.5">Brand Commercial & Corporate Film</div>
+            </div>
+
+            <div>
+              <div class="text-[10px] text-slate-400 uppercase tracking-wider">02. Production Schedule</div>
+              <div id="manifest-scale" class="text-slate-200 mt-0.5">Full-Day Intensive Production (8-10 Hours)</div>
+            </div>
+
+            <div>
+              <div class="text-[10px] text-slate-400 uppercase tracking-wider">03. Gear Setup (<span id="manifest-gear-count">4</span> Selected)</div>
+              <div id="manifest-gear" class="text-slate-300 text-[11px] mt-0.5 leading-relaxed">4K Cinema Rig, 4K Drone Aerials, Studio Lighting, Wireless Audio</div>
+            </div>
+
+            <div>
+              <div class="text-[10px] text-slate-400 uppercase tracking-wider">04. Deliverables (<span id="manifest-deliv-count">2</span> Formats)</div>
+              <div id="manifest-deliv" class="text-slate-300 text-[11px] mt-0.5 leading-relaxed">Full 4K Cinema Film, Vertical Reels Pack (3-5 Cuts)</div>
+            </div>
+
+            <div>
+              <div class="text-[10px] text-slate-400 uppercase tracking-wider">05. Primary Location</div>
+              <div id="manifest-location" class="text-emerald-400 font-bold mt-0.5">Mumbai / Navi Mumbai / Thane</div>
+            </div>
+
+            <div class="pt-2 border-t border-white/10 flex items-center justify-between">
+              <span class="text-[10px] text-slate-400 uppercase">DIRECTOR REVIEW:</span>
+              <span class="text-brand-gold font-bold text-xs">Abrar | Beyond Frames</span>
+            </div>
+          </div>
+
+          <!-- WhatsApp Direct Transmission Button -->
+          <div class="pt-2 space-y-2.5">
+            <a id="manifest-whatsapp-btn" 
+               href="#" 
+               target="_blank" 
+               rel="noopener"
+               class="w-full py-4 px-5 rounded-xl bg-brand-gold hover:bg-brand-goldLight text-brand-black text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-xl shadow-brand-gold/30 transition-all hover:scale-[1.02] active:scale-[0.98]">
+              <i data-lucide="message-square" class="w-4 h-4 fill-current"></i>
+              <span>Request Quote on WhatsApp</span>
+            </a>
+            
+            <p class="text-[10px] text-center text-slate-400 font-mono">
+              <i data-lucide="lock" class="w-3 h-3 inline text-brand-gold mr-1"></i>
+              Direct connection to +91 98929 67174 &bull; No obligation
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+    <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer id="footer" class="border-t border-white/10 bg-brand-dark/80 pt-16 pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+        
+        <!-- Studio Brand -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="focus-bracket w-10 h-10 rounded-xl overflow-hidden border border-brand-gold/60 shrink-0 bg-black flex items-center justify-center p-0.5">
+              <img src="assets/logo/beyond-frames-official-logo.jpg" alt="Beyond Frames" class="brand-logo-img w-full h-full object-cover rounded-lg">
+            </div>
+            <div>
+              <span class="font-serif font-bold text-lg tracking-[0.2em] text-white">
+                BEYOND <span class="text-brand-gold">FRAMES</span>
+              </span>
+              <div class="text-[8px] font-mono tracking-widest text-slate-400 uppercase">
+                Cinema Production Studio &bull; Maharashtra
+              </div>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 max-w-sm leading-relaxed">
+            Crafting cinema-grade visual narratives, commercial brand identity campaigns, high-velocity video edits, and royal celebration archives with optical precision.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://www.instagram.com/abrarphotography2010" target="_blank" rel="noopener" class="brand-instagram-link w-9 h-9 rounded-full bg-white/5 hover:bg-brand-gold hover:text-black text-slate-300 border border-white/10 flex items-center justify-center transition-all" title="Instagram">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="tel:+919892967174" class="brand-phone-link w-9 h-9 rounded-full bg-white/5 hover:bg-brand-gold hover:text-black text-slate-300 border border-white/10 flex items-center justify-center transition-all" title="Call">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+            <a href="mailto:beyondframess10@gmail.com" class="brand-email-link w-9 h-9 rounded-full bg-white/5 hover:bg-brand-gold hover:text-black text-slate-300 border border-white/10 flex items-center justify-center transition-all" title="Email">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Explore Links -->
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white">Explore Studio</h4>
+          <ul class="text-xs text-slate-400 space-y-2 font-medium">
+            <li><a href="index.html" class="hover:text-brand-gold transition-colors">Home Page</a></li>
+            <li><a href="portfolio.html" class="hover:text-brand-gold transition-colors">Curated Portfolio (18 Frames)</a></li>
+            <li><a href="commercial.html" class="hover:text-brand-gold transition-colors">Commercial Productions & Color Suite</a></li>
+            <li><a href="services.html" class="hover:text-brand-gold transition-colors">Services & Spec Configurator</a></li>
+            <li><a href="about.html" class="hover:text-brand-gold transition-colors">About Director Abrar & Gear Locker</a></li>
+            <li><a href="contact.html" class="hover:text-brand-gold transition-colors">Book Inquiry & Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Studio Info -->
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white">Production Inquiries</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Available All Over Maharashtra for upcoming campaigns, weddings, commercial shoots, music videos, and editorial features.
+          </p>
+          <div class="text-xs text-brand-gold pt-2 font-medium">
+            Call / WhatsApp: <a href="tel:+919892967174" class="hover:underline text-white font-bold">+91 98929 67174</a>
+          </div>
+          <div class="text-xs text-slate-400 font-medium">
+            Email: <a href="mailto:beyondframess10@gmail.com" class="brand-email-link brand-email-text hover:underline text-slate-300">beyondframess10@gmail.com</a>
+          </div>
+          <div class="text-xs text-slate-400 font-medium">
+            Instagram: <a href="https://www.instagram.com/abrarphotography2010" target="_blank" rel="noopener" class="brand-instagram-link hover:underline text-brand-gold font-mono">@abrarphotography2010</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4 border-t border-white/10">
+        <div>
+          &copy; <strong>BEYOND FRAMES</strong>. All rights reserved. Directed by Abrar.
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="#" class="hover:text-brand-gold transition-colors flex items-center gap-1" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+            <span>Back to top</span>
+            <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Custom Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

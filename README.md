@@ -1,51 +1,62 @@
-# 🎬 BEYOND FRAMES — Official Ready-to-Use Website & Portfolio
+# 🎬 BEYOND FRAMES — Official Multi-Page Studio Website & Portfolio
 
-Welcome to your complete, production-ready website for **BEYOND FRAMES**! 
+Welcome to the official, diversified multi-page website for **BEYOND FRAMES** (Directed by Abrar)!
 
-Everything is already created, fully connected, and ready for you to show clients right now.
-
----
-
-## ⚡ How to Open Your Website Right Now
-
-1. Go to `c:\PORTFOLIO WEB\`
-2. Double-click **`index.html`**
-3. The site opens instantly in your default web browser (Chrome, Edge, Brave, etc.)!
+The platform is designed as a luxury cinema and visual arts studio website, featuring dedicated standalone pages for each core aspect of the studio.
 
 ---
 
-## 🚀 NEW: Built-in Studio Manager (Upload Directly in Your Browser)
+## ⚡ Multi-Page Architecture
 
-You do **NOT** have to edit any code to customize your website!
-Look at the **bottom-left corner** of your website screen:
-1. Click the **`Studio Manager`** floating gold button.
-2. In the menu that pops up:
-   - **Tab 1: Brand Logo**: Click to choose your logo image (PNG, SVG, JPG). It instantly replaces the logos across your navbar and footer, and saves permanently in your browser!
-   - **Tab 2: + Add Portfolio Work**: Choose any photo from your computer, type the title, select category (*Photography, Cinematography, Commercial, Post & Grading*), enter your camera gear, and click **"Add to Live Portfolio"**. It will appear right at the top of your portfolio grid with full lightbox integration!
-   - **Tab 3: Contact & WhatsApp**: Enter your real WhatsApp number, email, and phone. All buttons on the website will instantly point to your real contact channels!
-   - **Tab 4: Manage Uploads**: View or delete your uploaded projects anytime.
-   - **Tab 5: Client Inquiries (Mini-CRM)**: All client booking inquiries submitted through the website are backed up here with timestamps, client phone numbers, budgets, and direct "WhatsApp Client" / "Email Client" reply buttons!
+Your website has been diversified into dedicated high-impact pages so visitors aren't overwhelmed on the homepage:
 
----
+1. **`index.html` — Executive Studio Home Page**:
+   - High-impact camera viewfinder HUD (timecode ticker, REC indicator, shutter telemetry, audio sound FX toggle).
+   - Cinematic hero headline: *CINEMATIC VISIONS. TIMELESS FRAMES.*
+   - 35mm moving cinema film strip marquee.
+   - Core disciplines navigation cards.
+   - Curated 4-master-frame highlights teaser with lightbox integration.
+   - Commercial brand & dual-reel post-production spotlight.
+   - Production pricing tiers teaser (₹8,000 / ₹15,000 / Custom).
+   - Director Abrar visual philosophy & credentials spotlight.
+   - Direct WhatsApp booking & consultation banner (+91 98929 67174).
 
-## 💎 What is Included Out-of-the-Box:
+2. **`portfolio.html` — Full 18-Frame Master Portfolio Archive**:
+   - Complete 18-frame cinema still collection.
+   - Live category filter tabs (*All, Cinematography, Photography, Commercial, Video Editing*).
+   - Director's Control Deck with live Aspect Ratio switcher (16:9 Scope, 4:5 Editorial, 1:1 Square).
+   - 4K cinema lightbox with detailed camera, lens, and client metadata.
+   - Mobile responsive 2-column grid with smooth expander disclosure.
 
-1. **Brand Identity**:
-   - Brand name: **BEYOND FRAMES**
-   - Official Emblem: Royal Platinum Silver & Burnished Gold **BF** Interlocking Monogram with Camera Framing Brackets
-   - Color palette: Deep Obsidian `#050507`, Volumetric Gold Ray Highlights, and Royal Gold `#D4AF37`
-   - Typography: Regal Editorial Serif (`Cinzel`) paired with ultra-clean modern sans (`Plus Jakarta Sans`)
+3. **`commercial.html` — Commercial Brand Campaigns & Video Editing Suite**:
+   - Flagship Commercial Campaign: *Golden Desserts & More* (architecture, gourmet culinary confectionery).
+   - Interactive DaVinci Resolve ACES RAW vs. Color Grade split slider.
+   - Commercial Lookbook: High-speed food optics, luxury storefronts, artisanal gourmet kulfi.
+   - Video Editing Suite: Multi-track timeline breakdown, pacing & sound design specs.
+   - Dual-Reel Vertical Phone Showcase:
+     - **Reel 01 (41s)**: High-velocity commercial edit.
+     - **Reel 02 (2m 07s)**: Full extended narrative showcase.
+     - Interactive reel switcher tabs and sound toggle.
 
-2. **Core Sections**:
-   - **Hero Section**: High-impact headline, showreel preview button, quick credentials stats ticker (100+ Projects, 4K/6K Cinema, 100% Color Graded).
-   - **Showreel Pop-up Player**: Plays your highlight reel in high-definition 16:9 cinema widescreen.
-   - **Curated Portfolio Gallery**: 12+ pre-configured projects filterable by *All, Cinematography, Photography, Commercial, and Post & Grading*.
-   - **Cinematic Fullscreen Lightbox**: Click any card to inspect high-resolution imagery with camera metadata (e.g., *Sony FX6, Cooke Anamorphic, A7R V*).
-   - **The Art of the Cut (Video Editing Suite)**: Multi-track timeline visualizer, sound design breakdown, and multi-format deliverables (16:9 cinema widescreen, 9:16 vertical reels with dynamic subtitles, and commercial 4:5 ads).
-   - **Production Investment Packages**: Clear tiers for Editorial Photography, Brand Video, and Complete Media Campaigns.
-   - **Cinema Gear Locker**: Full equipment listing (Sony A7 Mark 4, Canon R Series, Nikon systems, Porta & Sharpy & LC lighting, Godox/Rode/DJI wireless camera & mobile audio mics).
-   - **The Creative Process**: 4-step workflow from discovery to 4K master delivery.
-   - **High-Converting Booking Form**: Form with project selector and a direct **"Forward to WhatsApp"** button so you receive client leads straight to your phone.
+4. **`services.html` — Investment Packages & Interactive Spec Builder**:
+   - Transparent pricing packages:
+     - **Basic Plan** (Starts From ₹8,000) — Sony A7 IV, Porta Light, 1 Edited Video.
+     - **Professional Plan** (Starts From ₹15,000) — Dual-Cam Sony + Canon R, iPhone 16 Pro Max, LC500 Light, 3 Edited Videos.
+     - **Custom Plan** (Tailored Quote) — Multi-cam cinema rigs, 4K Drone aerials, wireless audio.
+   - The 4-Phase Beyond Frames Creative Process (Discovery, Pre-Production, Principal Photography, DaVinci Post).
+   - Interactive Spec Builder & Budget Configurator with real-time manifest HUD and WhatsApp quotation dispatch.
+
+5. **`about.html` — About Director Abrar & Cinema Gear Locker**:
+   - In-depth director biography and visual philosophy statement.
+   - Verified client reviews and testimonials.
+   - Cinema Gear Locker: Detailed optics inventory (Sony A7 IV, Canon R Series, prime lenses, Godox/Rode audio, Porta & LC500 lighting, gimbal stabilizers).
+   - Direct collaboration CTA.
+
+6. **`contact.html` — Production Booking & Inquiries**:
+   - High-converting client inquiry booking form with instant WhatsApp dispatch.
+   - Studio contact cards (Phone, WhatsApp, Email, Instagram).
+   - Geographic coverage badge (Available All Over Maharashtra).
+   - Production Booking FAQ accordion.
 
 ---
 
@@ -53,35 +64,32 @@ Look at the **bottom-left corner** of your website screen:
 
 ```text
 c:\PORTFOLIO WEB\
-├── index.html                  # Complete standalone website (double-click to open)
+├── index.html                  # Executive Home Page
+├── portfolio.html              # Full 18-Frame Portfolio Archive
+├── commercial.html             # Commercial Campaigns & Dual-Reel Showcase
+├── services.html               # Packages & Interactive Spec Builder
+├── about.html                  # Director Story & Cinema Gear Locker
+├── contact.html                # Booking Form & Studio Channels
 ├── README.md                   # This instruction manual
+├── deploy.bat                  # One-click Git deploy script
 ├── css\
-│   └── style.css               # Styling, animations, glassmorphism, responsive rules
+│   └── style.css               # Styling, camera HUD, animations, glassmorphism
 ├── js\
-│   └── main.js                 # Portfolio filtering, Lightbox, Slider, Studio CMS, WhatsApp
+│   └── main.js                 # Unified JavaScript engine across all pages
 └── assets\
-    ├── logo\
-    │   ├── beyond-frames-logo.svg
-    │   └── beyond-frames-icon.svg
-    ├── images\                 # High-resolution offline assets & drop folder
-    └── videos\                 # Local video clip drop folder
+    ├── logo\                   # Beyond Frames brand emblems
+    ├── portfolio\              # High-resolution 4K stills and video poster
+    └── videos\                 # Commercial video editing showcases (Reel 01 & 02)
 ```
 
 ---
 
-## 📞 Studio Contact & Service Area
+## 📞 Studio Contact & Booking Details
 
+- **Director**: Abrar
 - **Direct Phone / WhatsApp**: `+91 98929 67174`
 - **Official Instagram**: `https://www.instagram.com/abrarphotography2010` (`@abrarphotography2010`)
 - **Email**: `beyondframess10@gmail.com`
-- **Location**: `Available All Over Maharashtra • Traveling On Demand`
+- **Service Territory**: Available All Over Maharashtra • Traveling On Demand
 - **WhatsApp Chat Link**: `https://wa.me/919892967174`
-
----
-
-## 🌐 How to Put It Live on the Internet for Free
-
-When you are ready to show your site online:
-1. Visit **[Netlify Drop](https://app.netlify.com/drop)**
-2. Drag and drop the `c:\PORTFOLIO WEB` folder into the page.
-3. Your website is live worldwide with a free custom link and SSL (`https://`) in 30 seconds!
+- **Live GitHub Pages URL**: `https://shockcyber.github.io/Beyond-Frames/`

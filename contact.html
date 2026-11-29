@@ -1,0 +1,461 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BEYOND FRAMES | Photography, Videography, Cinematography & Post-Production</title>
+  <meta name="description" content="Official portfolio of Beyond Frames - Cinematic filmmaking, high-end photography, commercial video production, and color grading services.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/logo/beyond-frames-official-logo.jpg">
+  
+  <!-- Google Fonts: Editorial Serif + Techy Camera Monospace + Clean Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#040406',
+              dark: '#08080c',
+              card: '#0d0d14',
+              gold: '#d4af37',
+              goldLight: '#f5cf70',
+              goldDark: '#a17f22',
+              silver: '#f1f5f9',
+              cyan: '#38bdf8',
+              amber: '#f59e0b',
+              crimson: '#ef4444',
+            }
+          },
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['Cinzel', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-brand-black text-slate-100 font-body selection:bg-brand-gold selection:text-black">
+
+  <!-- Camera Shutter Flash Optical Pulse -->
+  <div id="camera-shutter-flash" class="camera-shutter-flash"></div>
+
+
+
+  <!-- Camera Monitor Scanline Sweep -->
+  <div class="camera-scanline"></div>
+
+  <!-- Cinematic Subtle Film Grain Texture -->
+  <div class="film-grain"></div>
+
+  <!-- =========================================================================
+       NAVIGATION BAR
+       ========================================================================= -->
+  <!-- =========================================================================
+       NAVIGATION BAR
+       ========================================================================= -->
+  <header id="main-navbar" class="fixed top-0 left-0 w-full z-40 nav-glass">
+    <div class="w-full px-4 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-3.5 group">
+        <div class="focus-bracket w-12 h-12 rounded-xl overflow-hidden border border-brand-gold/60 shadow-xl shadow-brand-gold/25 shrink-0 bg-black flex items-center justify-center p-0.5">
+          <img src="assets/logo/beyond-frames-official-logo.jpg" alt="Beyond Frames" class="brand-logo-img w-full h-full object-cover rounded-lg transition-transform duration-500 group-hover:scale-110">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-serif font-bold text-base tracking-[0.22em] text-white group-hover:text-brand-gold transition-colors">
+            BEYOND <span class="text-brand-gold">FRAMES</span>
+          </span>
+          <span class="text-[7.5px] font-semibold tracking-[0.25em] text-slate-400 uppercase -mt-0.5">
+            Photography &bull; Videography &bull; Editing
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden xl:flex items-center gap-6 text-xs font-medium tracking-wider uppercase">
+        <a href="index.html" class="text-slate-300 hover:text-brand-gold transition-colors duration-200">Home</a>
+        <a href="portfolio.html" class="text-slate-300 hover:text-brand-gold transition-colors duration-200">Portfolio</a>
+        <a href="commercial.html" class="text-slate-300 hover:text-brand-gold transition-colors duration-200">Commercial</a>
+        <a href="services.html" class="text-slate-300 hover:text-brand-gold transition-colors duration-200">Services & Pricing</a>
+        <a href="about.html" class="text-slate-300 hover:text-brand-gold transition-colors duration-200">About & Gear</a>
+        <a href="contact.html" class="text-brand-gold font-bold border-b border-brand-gold pb-0.5">Contact</a>
+      </nav>
+
+      <!-- Right Corner: Book Session & Mobile Toggle -->
+      <div class="flex items-center gap-3 sm:gap-4">
+        <a href="contact.html" class="px-5 sm:px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-gold text-brand-black hover:bg-brand-goldLight transition-all duration-300 shadow-lg shadow-brand-gold/25 flex items-center gap-2 hover:scale-105 active:scale-95">
+          <span>Book Session</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-toggle" class="xl:hidden text-slate-200 hover:text-brand-gold p-2 transition-colors" aria-label="Toggle Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-brand-dark/95 border-b border-white/10 px-6 py-6 space-y-4">
+      <a href="index.html" class="block text-base font-medium nav-link text-slate-200 hover:text-brand-gold">Home</a>
+      <a href="portfolio.html" class="block text-base font-medium nav-link text-slate-200 hover:text-brand-gold">Portfolio (18 Frames)</a>
+      <a href="commercial.html" class="block text-base font-medium nav-link text-slate-200 hover:text-brand-gold">Commercial & Video Editing</a>
+      <a href="services.html" class="block text-base font-medium nav-link text-slate-200 hover:text-brand-gold">Services & Spec Builder</a>
+      <a href="about.html" class="block text-base font-medium nav-link text-slate-200 hover:text-brand-gold">About Director & Gear Locker</a>
+      <a href="contact.html" class="block text-base font-medium nav-link text-brand-gold font-bold">Contact & Inquiries</a>
+      <div class="pt-4 border-t border-white/10 flex flex-col gap-3">
+        <a href="contact.html" class="w-full text-center text-xs font-bold uppercase tracking-wider py-3 rounded-full bg-brand-gold text-brand-black">
+          Book Session
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header Banner -->
+  <section class="pt-32 pb-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center border-b border-white/10">
+    <div class="inline-flex items-center gap-2 text-xs font-mono tracking-widest uppercase text-brand-gold mb-3">
+      <i data-lucide="mail" class="w-4 h-4"></i>
+      <span>Direct Inquiries &bull; WhatsApp Priority Response</span>
+    </div>
+    <h1 class="font-serif text-4xl sm:text-6xl font-bold text-white tracking-wide">
+      LET'S CREATE <span class="gold-gradient-text">TOGETHER</span>
+    </h1>
+    <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mt-4 leading-relaxed">
+      Ready to elevate your brand, film, or milestone event? Fill out the inquiry form below or connect directly on WhatsApp for an immediate consultation.
+    </p>
+  </section>
+
+  <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+      
+      <!-- Left Column: Contact Info & Value Prop -->
+      <div class="lg:col-span-5 space-y-8">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brand-gold mb-2">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            <span>Let's Create Together</span>
+          </div>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-wide text-white leading-tight">
+            BOOK YOUR <br>
+            <span class="gold-gradient-text">NEXT PRODUCTION</span>.
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base mt-4 leading-relaxed">
+            Have an upcoming commercial, film, wedding, fashion campaign, or editing project? 
+            Fill out the inquiry form and our studio will reply with a detailed proposal and availability within 24 hours.
+          </p>
+        </div>
+
+        <!-- Direct Contact Channels -->
+        <div class="space-y-4">
+          
+          <div class="p-4 rounded-xl bg-brand-card border border-white/10 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center shrink-0">
+              <i data-lucide="mail" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-slate-400">Direct Inquiries</div>
+              <a href="mailto:beyondframess10@gmail.com" class="brand-email-link brand-email-text text-sm sm:text-base font-semibold text-white hover:text-brand-gold transition-colors">
+                beyondframess10@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-brand-card border border-white/10 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center shrink-0">
+              <i data-lucide="phone-call" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-slate-400">Phone & WhatsApp</div>
+              <a href="tel:+919892967174" class="brand-phone-link brand-phone-text text-sm sm:text-base font-semibold text-white hover:text-brand-gold transition-colors">
+                +91 98929 67174
+              </a>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-brand-card border border-white/10 flex items-center gap-4 hover:border-brand-gold/40 transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-amber-500/20 via-pink-500/20 to-purple-500/20 text-brand-gold flex items-center justify-center shrink-0 border border-brand-gold/30">
+              <i data-lucide="instagram" class="w-5 h-5 text-brand-gold"></i>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-slate-400">Official Instagram</div>
+              <a href="https://www.instagram.com/abrarphotography2010" target="_blank" rel="noopener" class="brand-instagram-link text-sm sm:text-base font-semibold text-white hover:text-brand-gold transition-colors flex items-center gap-1.5">
+                <span>@abrarphotography2010</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-brand-gold"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-brand-card border border-white/10 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center shrink-0">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-slate-400">Studio Location</div>
+              <div class="brand-location-text text-sm font-semibold text-white">
+                Available All Over Maharashtra &bull; Traveling On Demand
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- WhatsApp Direct Chat Button -->
+        <a href="https://wa.me/919892967174?text=Hi%20Beyond%20Frames,%20I%20am%20interested%20in%20booking%20a%20shoot!" 
+           target="_blank" 
+           rel="noopener"
+           class="whatsapp-direct-btn inline-flex items-center justify-center gap-3 w-full py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-wider transition-all shadow-lg shadow-emerald-900/30">
+          <i data-lucide="message-circle" class="w-5 h-5"></i>
+          <span>Instant WhatsApp Chat (+91 98929 67174)</span>
+        </a>
+      </div>
+
+      <!-- Right Column: Interactive Form -->
+      <div class="lg:col-span-7">
+        <div class="p-8 sm:p-10 rounded-2xl bg-brand-card border border-white/10 shadow-2xl relative">
+          
+          <!-- Booking Form -->
+          <form id="booking-inquiry-form" class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+              
+              <div>
+                <label for="client-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Full Name / Brand <span class="text-brand-gold">*</span>
+                </label>
+                <input type="text" id="client-name" required placeholder="e.g. John Doe / Nike" 
+                       class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/10 text-white text-sm focus:outline-none focus:border-brand-gold transition-colors">
+              </div>
+
+              <div>
+                <label for="client-phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Phone / WhatsApp <span class="text-brand-gold">*</span>
+                </label>
+                <input type="tel" id="client-phone" required placeholder="e.g. +91 98765 43210" 
+                       class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/10 text-white text-sm focus:outline-none focus:border-brand-gold transition-colors">
+              </div>
+
+              <div>
+                <label for="client-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Email Address <span class="text-brand-gold">*</span>
+                </label>
+                <input type="email" id="client-email" required placeholder="e.g. john@example.com" 
+                       class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/10 text-white text-sm focus:outline-none focus:border-brand-gold transition-colors">
+              </div>
+
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              
+              <div>
+                <label for="project-type" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Project Type <span class="text-brand-gold">*</span>
+                </label>
+                <select id="project-type" required class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/10 text-white text-sm focus:outline-none focus:border-brand-gold transition-colors">
+                  <option value="cinematography">Cinematography & Brand Film</option>
+                  <option value="photography">Editorial & Commercial Photography</option>
+                  <option value="music-video">Music Video Production</option>
+                  <option value="color-grading">Post-Production & Color Grading</option>
+                  <option value="wedding-event">Luxury Wedding / Event Cinema</option>
+                  <option value="full-campaign">Full Commercial Media Campaign</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="budget-range" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Estimated Budget Range (INR)
+                </label>
+                <select id="budget-range" class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/10 text-white text-sm focus:outline-none focus:border-brand-gold transition-colors">
+                  <option value="15k-35k">₹15,000 – ₹35,000</option>
+                  <option value="35k-75k">₹35,000 – ₹75,000</option>
+                  <option value="75k-150k">₹75,000 – ₹1,50,000</option>
+                  <option value="150k-300k">₹1,50,000 – ₹3,00,000</option>
+                  <option value="300k+">₹3,00,000+</option>
+                  <option value="flexible">Flexible / Custom Scope</option>
+                </select>
+              </div>
+
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label for="project-date" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Estimated Shoot Date
+                </label>
+                <input type="date" id="project-date" 
+                       class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/10 text-white text-sm focus:outline-none focus:border-brand-gold transition-colors">
+              </div>
+
+              <div>
+                <label for="project-location" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Shoot Location / City
+                </label>
+                <input type="text" id="project-location" placeholder="e.g. New York / Studio / Worldwide" 
+                       class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/10 text-white text-sm focus:outline-none focus:border-brand-gold transition-colors">
+              </div>
+            </div>
+
+            <div>
+              <label for="project-details" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                Project Vision & Details <span class="text-brand-gold">*</span>
+              </label>
+              <textarea id="project-details" rows="4" required placeholder="Tell us about your brand, story, desired mood, deliverables (e.g. 4K horizontal film + vertical reels), and timeline..." 
+                        class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/10 text-white text-sm focus:outline-none focus:border-brand-gold transition-colors"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-xl text-xs font-bold uppercase tracking-wider bg-brand-gold text-brand-black hover:bg-brand-goldLight transition-all duration-300 shadow-xl shadow-brand-gold/25 flex items-center justify-center gap-2">
+              <span>Submit Production Inquiry</span>
+              <i data-lucide="send" class="w-4 h-4"></i>
+            </button>
+
+            <div class="text-[11px] text-center text-slate-400">
+              We respect your privacy. No spam. You will hear directly from the studio director.
+            </div>
+          </form>
+
+          <!-- Success Notification (Hidden initially) -->
+          <div id="form-success-message" class="hidden text-center py-10 space-y-4">
+            <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 flex items-center justify-center mx-auto animate-pulse">
+              <i data-lucide="check-check" class="w-8 h-8"></i>
+            </div>
+            
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-mono text-[10px] uppercase tracking-widest">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+              <span>[ INQUIRY LOGGED & DISPATCHED TO beyondframess10@gmail.com ]</span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">Production Inquiry Received</h3>
+            <p class="text-xs sm:text-sm text-slate-300 max-w-lg mx-auto leading-relaxed">
+              Your inquiry has been dispatched to <strong>Beyond Frames</strong>. A copy has been delivered to 
+              <span class="text-brand-gold font-mono font-semibold">beyondframess10@gmail.com</span>. 
+              For instant same-day response, chat directly with the Director on WhatsApp!
+            </p>
+
+            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <a id="form-send-whatsapp-btn" href="#" target="_blank" rel="noopener" class="w-full sm:w-auto px-6 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider bg-emerald-600 hover:bg-emerald-500 text-white transition-all flex items-center justify-center gap-2 shadow-xl shadow-emerald-900/40 hover:scale-105">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>Direct WhatsApp Chat (+91 98929 67174)</span>
+              </a>
+              <a id="form-send-email-btn" href="#" class="w-full sm:w-auto px-6 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider bg-white/10 hover:bg-white/15 border border-white/20 text-white transition-all flex items-center justify-center gap-2">
+                <i data-lucide="mail" class="w-4 h-4 text-brand-gold"></i>
+                <span>Open in Email App</span>
+              </a>
+              <button id="form-reset-btn" class="w-full sm:w-auto px-5 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider bg-transparent hover:bg-white/5 border border-white/10 text-slate-400 hover:text-white transition-all">
+                New Inquiry
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+    <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer id="footer" class="border-t border-white/10 bg-brand-dark/80 pt-16 pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+        
+        <!-- Studio Brand -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="focus-bracket w-10 h-10 rounded-xl overflow-hidden border border-brand-gold/60 shrink-0 bg-black flex items-center justify-center p-0.5">
+              <img src="assets/logo/beyond-frames-official-logo.jpg" alt="Beyond Frames" class="brand-logo-img w-full h-full object-cover rounded-lg">
+            </div>
+            <div>
+              <span class="font-serif font-bold text-lg tracking-[0.2em] text-white">
+                BEYOND <span class="text-brand-gold">FRAMES</span>
+              </span>
+              <div class="text-[8px] font-mono tracking-widest text-slate-400 uppercase">
+                Cinema Production Studio &bull; Maharashtra
+              </div>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 max-w-sm leading-relaxed">
+            Crafting cinema-grade visual narratives, commercial brand identity campaigns, high-velocity video edits, and royal celebration archives with optical precision.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://www.instagram.com/abrarphotography2010" target="_blank" rel="noopener" class="brand-instagram-link w-9 h-9 rounded-full bg-white/5 hover:bg-brand-gold hover:text-black text-slate-300 border border-white/10 flex items-center justify-center transition-all" title="Instagram">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="tel:+919892967174" class="brand-phone-link w-9 h-9 rounded-full bg-white/5 hover:bg-brand-gold hover:text-black text-slate-300 border border-white/10 flex items-center justify-center transition-all" title="Call">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+            <a href="mailto:beyondframess10@gmail.com" class="brand-email-link w-9 h-9 rounded-full bg-white/5 hover:bg-brand-gold hover:text-black text-slate-300 border border-white/10 flex items-center justify-center transition-all" title="Email">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Explore Links -->
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white">Explore Studio</h4>
+          <ul class="text-xs text-slate-400 space-y-2 font-medium">
+            <li><a href="index.html" class="hover:text-brand-gold transition-colors">Home Page</a></li>
+            <li><a href="portfolio.html" class="hover:text-brand-gold transition-colors">Curated Portfolio (18 Frames)</a></li>
+            <li><a href="commercial.html" class="hover:text-brand-gold transition-colors">Commercial Productions & Color Suite</a></li>
+            <li><a href="services.html" class="hover:text-brand-gold transition-colors">Services & Spec Configurator</a></li>
+            <li><a href="about.html" class="hover:text-brand-gold transition-colors">About Director Abrar & Gear Locker</a></li>
+            <li><a href="contact.html" class="hover:text-brand-gold transition-colors">Book Inquiry & Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Studio Info -->
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white">Production Inquiries</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Available All Over Maharashtra for upcoming campaigns, weddings, commercial shoots, music videos, and editorial features.
+          </p>
+          <div class="text-xs text-brand-gold pt-2 font-medium">
+            Call / WhatsApp: <a href="tel:+919892967174" class="hover:underline text-white font-bold">+91 98929 67174</a>
+          </div>
+          <div class="text-xs text-slate-400 font-medium">
+            Email: <a href="mailto:beyondframess10@gmail.com" class="brand-email-link brand-email-text hover:underline text-slate-300">beyondframess10@gmail.com</a>
+          </div>
+          <div class="text-xs text-slate-400 font-medium">
+            Instagram: <a href="https://www.instagram.com/abrarphotography2010" target="_blank" rel="noopener" class="brand-instagram-link hover:underline text-brand-gold font-mono">@abrarphotography2010</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4 border-t border-white/10">
+        <div>
+          &copy; <strong>BEYOND FRAMES</strong>. All rights reserved. Directed by Abrar.
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="#" class="hover:text-brand-gold transition-colors flex items-center gap-1" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+            <span>Back to top</span>
+            <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Custom Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
