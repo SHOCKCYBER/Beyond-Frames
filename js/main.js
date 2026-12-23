@@ -1,4 +1,4 @@
-﻿/**
+/**
  * BEYOND FRAMES - Interactive Portfolio & Studio Engine
  * Full-featured Photography, Videography, Cinematography & Post-Production Platform
  * Includes In-Browser Live CMS / Customizer (Logo upload, Photo upload, Contact updates, WhatsApp sync)
@@ -93,7 +93,7 @@ function initNavbar() {
     } else {
       navbar.classList.remove('scrolled');
     }
-  });
+  }, { passive: true });
 
   if (mobileToggle && mobileMenu) {
     mobileToggle.addEventListener('click', () => {
@@ -1560,6 +1560,7 @@ Hello Abrar, I configured this project manifest on your Beyond Frames website. P
    13. 3D HOLOGRAPHIC CARD PHYSICS & ANAMORPHIC SHEEN
    ========================================== */
 function initCardTiltPhysics() {
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
   const cards = document.querySelectorAll('.portfolio-card');
   cards.forEach(card => {
     // Inject sheen element if missing
@@ -1646,7 +1647,7 @@ function initDirectorsConsole() {
     });
 
     document.addEventListener('mousemove', (e) => {
-      if (!loupeActive) return;
+      if (!loupeActive || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
       const target = e.target.closest('.portfolio-card');
       if (target) {
         const img = target.querySelector('img');
@@ -1731,9 +1732,9 @@ function initCommercialColorSlider() {
     isDragging = false;
   });
 
-  // Hover tracking when not dragging
+  // Hover tracking when not dragging (desktop fine pointer only)
   stage.addEventListener('mousemove', (e) => {
-    if (isDragging) return;
+    if (isDragging || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     updateGradePosition(e.clientX);
   });
 

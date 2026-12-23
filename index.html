@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
@@ -68,19 +68,19 @@
   <!-- =========================================================================
        NAVIGATION BAR
        ========================================================================= -->
-  <header id="main-navbar" class="fixed top-0 left-0 w-full z-40 nav-glass">
-    <div class="w-full px-4 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
+  <header id="main-navbar" class="fixed top-0 left-0 w-full z-40 nav-glass overflow-x-clip">
+    <div class="w-full px-4 sm:px-8 lg:px-12 h-16 sm:h-20 flex items-center justify-between gap-2">
       
       <!-- Brand Logo (Left Corner) -->
-      <a href="#hero" class="flex items-center gap-3.5 group">
-        <div class="focus-bracket w-12 h-12 rounded-xl overflow-hidden border border-brand-gold/60 shadow-xl shadow-brand-gold/25 shrink-0 bg-black flex items-center justify-center p-0.5">
+      <a href="#hero" class="flex items-center gap-2.5 sm:gap-3.5 group min-w-0">
+        <div class="focus-bracket w-10 h-10 sm:w-12 sm:h-12 rounded-xl overflow-hidden border border-brand-gold/60 shadow-xl shadow-brand-gold/25 shrink-0 bg-black flex items-center justify-center p-0.5">
           <img src="assets/logo/beyond-frames-official-logo.jpg" alt="Beyond Frames" class="brand-logo-img w-full h-full object-cover rounded-lg transition-transform duration-500 group-hover:scale-110">
         </div>
-        <div class="flex flex-col">
-          <span class="font-serif font-bold text-base tracking-[0.22em] text-white group-hover:text-brand-gold transition-colors">
+        <div class="flex flex-col min-w-0">
+          <span class="font-serif font-bold text-sm sm:text-base tracking-[0.14em] sm:tracking-[0.22em] text-white group-hover:text-brand-gold transition-colors whitespace-nowrap">
             BEYOND <span class="text-brand-gold">FRAMES</span>
           </span>
-          <span class="text-[7.5px] font-semibold tracking-[0.25em] text-slate-400 uppercase -mt-0.5">
+          <span class="hidden sm:block text-[7.5px] font-semibold tracking-[0.25em] text-slate-400 uppercase -mt-0.5 whitespace-nowrap">
             Photography &bull; Videography &bull; Editing
           </span>
         </div>
@@ -102,8 +102,8 @@
       </nav>
 
       <!-- Right Corner: Book Session & Mobile Toggle -->
-      <div class="flex items-center gap-3 sm:gap-4">
-        <a href="#contact" class="px-5 sm:px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-gold text-brand-black hover:bg-brand-goldLight transition-all duration-300 shadow-lg shadow-brand-gold/25 flex items-center gap-2 hover:scale-105 active:scale-95">
+      <div class="flex items-center gap-2 sm:gap-4 shrink-0">
+        <a href="#contact" class="hidden sm:flex px-5 sm:px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-gold text-brand-black hover:bg-brand-goldLight transition-all duration-300 shadow-lg shadow-brand-gold/25 items-center gap-2 hover:scale-105 active:scale-95">
           <span>Book Session</span>
           <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
         </a>
@@ -164,7 +164,7 @@
     <div class="absolute inset-0 z-0">
       <img src="assets/portfolio/golden-tide-avian-flight.jpg" 
            alt="Cinematic production studio background by Director Abrar" 
-           class="w-full h-full object-cover opacity-20 filter brightness-70 scale-105 animate-pulse duration-[12000ms]">
+           class="w-full h-full object-cover opacity-20 filter brightness-70 scale-105">
       <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/80 to-brand-black/90"></div>
       <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(4,4,6,0.92)_100%)]"></div>
     </div>
@@ -182,10 +182,12 @@
         </div>
 
         <!-- Studio Status Pill -->
-        <div class="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-black/80 border border-brand-gold/40 backdrop-blur-md font-mono text-xs shadow-lg shadow-black/80">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-          <span class="w-2 h-2 rounded-full bg-emerald-400 -ml-4"></span>
-          <span class="font-semibold tracking-[0.2em] uppercase text-slate-200">
+        <div class="inline-flex items-center gap-2.5 px-4 sm:px-5 py-2 max-w-full rounded-full bg-black/80 border border-brand-gold/40 backdrop-blur-md font-mono text-[10px] sm:text-xs shadow-lg shadow-black/80">
+          <span class="relative flex h-2 w-2 shrink-0">
+            <span class="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping"></span>
+            <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+          </span>
+          <span class="font-semibold tracking-[0.12em] sm:tracking-[0.2em] uppercase text-slate-200 text-center">
             Now Booking Productions &bull; Available All Over Maharashtra
           </span>
         </div>
@@ -208,7 +210,7 @@
         </div>
 
         <!-- Main Title -->
-        <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-[0.05em] uppercase leading-tight sm:leading-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)]">
+        <h1 class="font-serif text-2xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-[0.04em] sm:tracking-[0.05em] uppercase leading-tight sm:leading-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)]">
           WHERE VISION <br class="hidden sm:inline">
           <span class="gold-shimmer-text">TRANSCENDS</span> THE LENS.
         </h1>
@@ -253,28 +255,28 @@
       <!-- Stats Bar with Camera Tech Badges -->
       <div class="pt-14 grid grid-cols-2 md:grid-cols-4 gap-6 border-t border-white/10 max-w-4xl mx-auto">
         <div class="text-center">
-          <div class="font-serif text-3xl sm:text-4xl font-bold text-white">100<span class="text-brand-gold">+</span></div>
+          <div class="font-serif text-2xl sm:text-4xl font-bold text-white">100<span class="text-brand-gold">+</span></div>
           <div class="text-[11px] font-mono uppercase tracking-widest text-slate-400 mt-1 flex items-center justify-center gap-1.5">
             <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>
             <span>Projects Delivered</span>
           </div>
         </div>
         <div class="text-center">
-          <div class="font-serif text-3xl sm:text-4xl font-bold text-white">4K / 6K / 8K</div>
+          <div class="font-serif text-lg sm:text-3xl md:text-4xl font-bold text-white">4K / 6K / 8K</div>
           <div class="text-[11px] font-mono uppercase tracking-widest text-slate-400 mt-1 flex items-center justify-center gap-1.5">
             <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>
             <span>Cinema Pipeline</span>
           </div>
         </div>
         <div class="text-center">
-          <div class="font-serif text-3xl sm:text-4xl font-bold text-white">10-BIT 4:2:2</div>
+          <div class="font-serif text-lg sm:text-3xl md:text-4xl font-bold text-white">10-BIT 4:2:2</div>
           <div class="text-[11px] font-mono uppercase tracking-widest text-slate-400 mt-1 flex items-center justify-center gap-1.5">
             <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>
             <span>All-Intra Codec</span>
           </div>
         </div>
         <div class="text-center">
-          <div class="font-serif text-3xl sm:text-4xl font-bold text-white">8<span class="text-brand-gold">+</span> Yrs</div>
+          <div class="font-serif text-2xl sm:text-4xl font-bold text-white">8<span class="text-brand-gold">+</span> Yrs</div>
           <div class="text-[11px] font-mono uppercase tracking-widest text-slate-400 mt-1 flex items-center justify-center gap-1.5">
             <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>
             <span>Industry Mastery</span>
@@ -393,7 +395,7 @@
   <!-- =========================================================================
        CORE DISCIPLINES / SERVICES BANNER
        ========================================================================= -->
-  <section class="py-12 border-y border-white/10 bg-brand-dark/50">
+  <section class="py-12 border-y border-white/10 bg-brand-dark/50 overflow-x-clip">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
         
@@ -429,7 +431,7 @@
   <!-- =========================================================================
        PORTFOLIO GALLERY (FILTERABLE + INTERACTIVE LIGHTBOX)
        ========================================================================= -->
-  <section id="portfolio" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+  <section id="portfolio" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto overflow-x-clip">
     <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
       <div>
         <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brand-gold mb-2">
@@ -445,7 +447,7 @@
       </div>
 
       <!-- Filter Tabs (Smooth horizontal touch-swipe pill bar on mobile, wrapped on desktop) -->
-      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 pt-1 max-w-full -mx-4 px-4 sm:mx-0 sm:px-0 sm:flex-wrap">
+      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 pt-1 w-full sm:w-auto sm:flex-wrap">
         <button class="filter-btn active px-4 py-2 rounded-full text-xs font-semibold tracking-wider transition-all flex items-center gap-2 shrink-0 whitespace-nowrap" data-filter="all">
           <span>All</span>
           <span class="badge-count px-1.5 py-0.5 rounded-full text-[10px] bg-black/30">18</span>
@@ -472,10 +474,10 @@
     <!-- =========================================================================
          THE DIRECTOR'S CONTROL DECK (LIVE ASPECT RATIO & FILM STOCK SWITCHER)
          ========================================================================= -->
-    <div class="director-console mb-10 p-4 sm:p-5 rounded-2xl flex flex-col xl:flex-row items-center justify-between gap-4">
+    <div class="director-console mb-10 p-4 sm:p-5 rounded-2xl flex flex-col xl:flex-row items-center justify-between gap-4 overflow-hidden">
       
       <!-- Left: Console Status & Label -->
-      <div class="flex items-center gap-3.5">
+      <div class="flex items-center gap-3.5 min-w-0 max-w-full">
         <div class="w-10 h-10 rounded-xl bg-brand-gold/15 border border-brand-gold/40 flex items-center justify-center text-brand-gold shrink-0">
           <i data-lucide="sliders" class="w-5 h-5"></i>
         </div>
@@ -489,10 +491,10 @@
       </div>
 
       <!-- Right: Control Dials & Toggles -->
-      <div class="flex flex-wrap items-center justify-center gap-3">
+      <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 w-full xl:w-auto max-w-full">
         
         <!-- Live Aspect Ratio Switcher -->
-        <div class="flex items-center gap-1 bg-black/80 p-1 rounded-xl border border-white/10 font-mono text-[10px]">
+        <div class="flex flex-wrap items-center justify-center gap-1 bg-black/80 p-1 rounded-xl border border-white/10 font-mono text-[10px] max-w-full">
           <span class="text-slate-500 px-2 uppercase text-[9px] font-bold">ASPECT:</span>
           <button class="aspect-mode-btn active" data-aspect="default" title="Native Frame Proportions">ORIGINAL</button>
           <button class="aspect-mode-btn" data-aspect="cine-widescreen" title="2.39:1 Anamorphic Cinema Scope">2.39:1 CINE</button>
@@ -501,7 +503,7 @@
         </div>
 
         <!-- Film Stock Emulation -->
-        <div class="flex items-center gap-1 bg-black/80 p-1 rounded-xl border border-white/10 font-mono text-[10px]">
+        <div class="flex flex-wrap items-center justify-center gap-1 bg-black/80 p-1 rounded-xl border border-white/10 font-mono text-[10px] max-w-full">
           <span class="text-slate-500 px-2 uppercase text-[9px] font-bold">STOCK:</span>
           <button class="film-stock-btn active" data-stock="raw" title="Crisp Digital 8K Sensor RAW">8K RAW</button>
           <button class="film-stock-btn" data-stock="kodak" title="Authentic 35mm Kodak Film Grain & Halation">🎞️ KODAK 35MM</button>
@@ -982,7 +984,7 @@
   <!-- =========================================================================
        COMMERCIAL BRAND PRODUCTIONS & DAVINCI COLOR SUITE
        ========================================================================= -->
-  <section id="commercial" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
+  <section id="commercial" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative overflow-hidden">
     
     <!-- Ambient Gold Glow Backdrops -->
     <div class="absolute -top-32 -left-32 w-96 h-96 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none"></div>
@@ -1005,7 +1007,7 @@
     <!-- =======================================================================
          INTERACTIVE DAVINCI COLOR SUITE: BEFORE & AFTER RAW SLIDER
          ======================================================================= -->
-    <div class="mb-20 max-w-5xl mx-auto p-6 sm:p-10 rounded-3xl bg-brand-card/90 border border-brand-gold/30 shadow-2xl relative">
+    <div class="mb-20 max-w-5xl mx-auto p-4 sm:p-10 rounded-3xl bg-brand-card/90 border border-brand-gold/30 shadow-2xl relative overflow-hidden">
       
       <!-- Studio Header Controls -->
       <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b border-white/10 gap-4">
@@ -1280,7 +1282,7 @@
   <!-- =========================================================================
        VIDEO EDITING & POST-PRODUCTION SECTION
        ========================================================================= -->
-  <section id="editing" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+  <section id="editing" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 overflow-x-clip">
     <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
       <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brand-gold">
         <i data-lucide="scissors" class="w-4 h-4"></i>
@@ -1427,7 +1429,7 @@
           <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
           <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
           <div class="w-3 h-3 rounded-full bg-emerald-500/80"></div>
-          <span class="text-xs font-mono text-slate-400 pl-2">BeyondFrames_MasterCut_4K.prproj &bull; 3840&times;2160 &bull; 24fps</span>
+          <span class="text-xs font-mono text-slate-400 pl-2 min-w-0 break-all sm:break-normal">BeyondFrames_MasterCut_4K.prproj &bull; 3840&times;2160 &bull; 24fps</span>
         </div>
         <div class="flex items-center gap-2 text-xs font-semibold text-brand-gold bg-brand-gold/10 px-3 py-1 rounded-full border border-brand-gold/30 w-fit">
           <i data-lucide="check" class="w-3.5 h-3.5"></i>
@@ -1578,7 +1580,7 @@
       <a href="https://wa.me/919892967174?text=Hi%20Beyond%20Frames,%20I%20have%20raw%20footage%20I%20would%20like%20edited!" 
          target="_blank" 
          rel="noopener"
-         class="whatsapp-direct-btn whitespace-nowrap px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-gold text-brand-black hover:bg-brand-goldLight transition-all flex items-center gap-2 shadow-lg shadow-brand-gold/20">
+         class="whatsapp-direct-btn sm:whitespace-nowrap text-center px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-gold text-brand-black hover:bg-brand-goldLight transition-all flex items-center justify-center gap-2 shadow-lg shadow-brand-gold/20 max-w-full">
         <i data-lucide="message-circle" class="w-4 h-4"></i>
         <span>Send Footage on WhatsApp</span>
       </a>
@@ -1589,7 +1591,7 @@
   <!-- =========================================================================
        SERVICES & PACKAGES SECTION
        ========================================================================= -->
-  <section id="services" class="py-24 bg-brand-dark/70 border-t border-white/10">
+  <section id="services" class="py-24 bg-brand-dark/70 border-t border-white/10 overflow-x-clip">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
@@ -1779,7 +1781,7 @@
   <!-- =========================================================================
        CREATIVE PROCESS / WORKFLOW
        ========================================================================= -->
-  <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+  <section class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto overflow-x-clip">
     <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
       <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brand-gold">
         <i data-lucide="git-commit" class="w-4 h-4"></i>
@@ -1834,7 +1836,7 @@
   <!-- =========================================================================
        EQUIPMENT & CINEMA GEAR LOCKER (BUILDS MASSIVE CLIENT TRUST)
        ========================================================================= -->
-  <section id="gear" class="py-24 bg-brand-dark/50 border-t border-white/10">
+  <section id="gear" class="py-24 bg-brand-dark/50 border-t border-white/10 overflow-x-clip">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
@@ -2002,7 +2004,7 @@
           </div>
 
           <!-- Live Optical Calibration Specs Dashboard -->
-          <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
             
             <div class="p-4 rounded-xl bg-brand-dark/80 border border-white/10">
               <div class="text-[10px] font-mono uppercase text-slate-400 tracking-wider">Field of View (FOV)</div>
@@ -2049,7 +2051,7 @@
   <!-- =========================================================================
        ABOUT BEYOND FRAMES
        ========================================================================= -->
-  <section id="about" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+  <section id="about" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto overflow-x-clip">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
       
       <!-- Portrait / Studio Photo with Sleek Viewfinder Treatment -->
@@ -2137,7 +2139,7 @@
   <!-- =========================================================================
        INTERACTIVE PRODUCTION PACKAGE & SPEC CONFIGURATOR
        ========================================================================= -->
-  <section id="spec-builder" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative">
+  <section id="spec-builder" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10 relative overflow-x-clip">
     
     <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
       <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brand-gold">
@@ -2319,7 +2321,7 @@
       </div>
 
       <!-- Right Column: Live Production Manifest Card (4-5 Cols Sticky) -->
-      <div class="lg:col-span-5 xl:col-span-4 sticky top-28 space-y-4">
+      <div class="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-28 space-y-4">
         
         <div class="manifest-card p-6 rounded-2xl space-y-5">
           
@@ -2393,7 +2395,7 @@
   <!-- =========================================================================
        BOOKING & INQUIRY FORM (CONVERSION MACHINE)
        ========================================================================= -->
-  <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+  <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto overflow-x-clip">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
       
       <!-- Left Column: Contact Info & Value Prop -->
@@ -2420,9 +2422,9 @@
             <div class="w-12 h-12 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center shrink-0">
               <i data-lucide="mail" class="w-5 h-5"></i>
             </div>
-            <div>
+            <div class="min-w-0">
               <div class="text-xs uppercase tracking-wider text-slate-400">Direct Inquiries</div>
-              <a href="mailto:beyondframess10@gmail.com" class="brand-email-link brand-email-text text-sm sm:text-base font-semibold text-white hover:text-brand-gold transition-colors">
+              <a href="mailto:beyondframess10@gmail.com" class="brand-email-link brand-email-text text-sm sm:text-base font-semibold text-white hover:text-brand-gold transition-colors break-all sm:break-normal">
                 beyondframess10@gmail.com
               </a>
             </div>
@@ -2585,7 +2587,7 @@
               <i data-lucide="check-check" class="w-8 h-8"></i>
             </div>
             
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-mono text-[10px] uppercase tracking-widest">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-mono text-[10px] uppercase tracking-widest max-w-full flex-wrap justify-center break-all sm:break-normal">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
               <span>[ INQUIRY LOGGED & DISPATCHED TO beyondframess10@gmail.com ]</span>
             </div>
@@ -2622,7 +2624,7 @@
   <!-- =========================================================================
        FOOTER
        ========================================================================= -->
-  <footer class="border-t border-white/10 bg-brand-black pt-16 pb-12">
+  <footer class="border-t border-white/10 bg-brand-black pt-16 pb-12 overflow-x-clip">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-white/10">
@@ -2754,7 +2756,7 @@
   <!-- =========================================================================
        FLOATING AI CREATIVE PRODUCER & BOOK SESSION DOCK (BOTTOM-RIGHT)
        ========================================================================= -->
-  <div class="fixed bottom-6 right-6 z-40 flex items-center gap-3">
+  <div class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 flex items-center gap-3">
     
     <!-- AI Creative Producer Floating Trigger -->
     <button id="ai-producer-trigger-btn" class="ai-producer-trigger" aria-label="Open AI Creative Producer">

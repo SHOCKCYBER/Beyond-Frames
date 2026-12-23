@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    BEYOND FRAMES - ROYAL CINEMATIC & CAMERA-TECH HUD STYLESHEET
    High-tech camera monitor interface, optical telemetry, and luxury gold aesthetics.
    ========================================================================== */
@@ -49,7 +49,10 @@ html {
   font-family: var(--font-body);
   background-color: var(--bg-primary);
   color: var(--text-main);
-  overflow-x: hidden;
+  overflow-x: clip;
+  width: 100%;
+  max-width: 100%;
+  overscroll-behavior-x: none;
 }
 
 body {
@@ -57,6 +60,23 @@ body {
   position: relative;
   background-color: var(--bg-primary);
   min-height: 100vh;
+  overflow-x: clip;
+  width: 100%;
+  max-width: 100%;
+  overscroll-behavior-x: none;
+}
+
+header,
+section,
+footer {
+  max-width: 100%;
+}
+
+@supports not (overflow-x: clip) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
 }
 
 /* Custom Scrollbar */
@@ -78,10 +98,9 @@ body {
 /* Noise overlay for cinematic film grain */
 .film-grain {
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   pointer-events: none;
   z-index: 9999;
   opacity: 0.038;
@@ -325,13 +344,16 @@ body {
 .hero-viewfinder-frame {
   position: relative;
   display: inline-block;
-  padding: 1.25rem 1.75rem;
-  max-width: 960px;
+  padding: 1rem 1.15rem;
+  max-width: 100%;
+  width: auto;
   margin: 0 auto;
+  overflow-wrap: break-word;
 }
 
 @media (min-width: 640px) {
   .hero-viewfinder-frame {
+    max-width: 960px;
     padding: 1.6rem 2.8rem;
   }
 }
@@ -349,12 +371,10 @@ body {
 @keyframes bracketBreathing {
   0% {
     opacity: 0.5;
-    transform: scale(1);
     border-color: rgba(212, 175, 55, 0.5);
   }
   100% {
     opacity: 1;
-    transform: scale(1.08);
     border-color: rgba(245, 207, 112, 0.95);
     filter: drop-shadow(0 0 5px rgba(212, 175, 55, 0.6));
   }
@@ -679,7 +699,8 @@ body {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100vw;
+  right: 0;
+  width: 100%;
   height: 2px;
   background: linear-gradient(90deg, transparent 0%, rgba(56, 189, 248, 0.25) 25%, rgba(212, 175, 55, 0.5) 50%, rgba(56, 189, 248, 0.25) 75%, transparent 100%);
   opacity: 0.3;
@@ -753,6 +774,7 @@ body.lut-falsecolor {
   overflow: hidden;
   position: relative;
   width: 100%;
+  max-width: 100%;
   background: #000000;
   border-top: 1px solid rgba(212, 175, 55, 0.25);
   border-bottom: 1px solid rgba(212, 175, 55, 0.25);
@@ -1336,9 +1358,7 @@ body.lut-falsecolor {
    AI CREATIVE PRODUCER (CLIENT PROJECT COPILOT)
    ========================================================================== */
 .ai-producer-trigger {
-  position: fixed;
-  bottom: 24px;
-  right: 24px;
+  position: relative;
   z-index: 45;
   display: flex;
   align-items: center;
@@ -1395,9 +1415,9 @@ body.lut-falsecolor {
   bottom: 86px;
   right: 24px;
   width: 420px;
-  max-width: calc(100vw - 32px);
+  max-width: calc(100% - 32px);
   height: 600px;
-  max-height: calc(100vh - 110px);
+  max-height: calc(100dvh - 110px);
   background: linear-gradient(165deg, rgba(14, 14, 20, 0.98), rgba(6, 6, 10, 0.99));
   border: 1px solid rgba(212, 175, 55, 0.4);
   border-radius: 24px;
@@ -1697,5 +1717,73 @@ body.lut-falsecolor {
   /* Mobile touch tap feedback */
   .portfolio-card:active {
     transform: scale(0.97) !important;
+  }
+}
+
+/* ==========================================================================
+   MOBILE STABILITY & TOUCH LOCKDOWN (ZERO HORIZONTAL DRIFT / JITTER)
+   ========================================================================== */
+@media (max-width: 639px) {
+  .color-grade-badge {
+    top: 10px;
+    padding: 4px 8px;
+    font-size: 8px;
+    letter-spacing: 0.06em;
+  }
+
+  .color-grade-badge.before-badge {
+    left: 10px;
+  }
+
+  .color-grade-badge.after-badge {
+    right: 10px;
+  }
+
+  .ai-producer-trigger {
+    padding: 6px;
+  }
+
+  .camera-scanline {
+    display: none;
+  }
+}
+
+@media (hover: none), (pointer: coarse), (max-width: 767px) {
+  .portfolio-card {
+    transform-style: flat !important;
+    perspective: none !important;
+    will-change: auto !important;
+  }
+
+  .portfolio-card:hover {
+    transform: none !important;
+  }
+
+  .portfolio-card:hover img {
+    transform: none !important;
+  }
+
+  .portfolio-card .card-hud-telemetry,
+  .portfolio-card .portfolio-overlay {
+    transform: none !important;
+  }
+
+  .service-card:hover,
+  .commercial-lookbook-card:hover {
+    transform: none !important;
+  }
+
+  .focus-bracket:hover::before {
+    top: -4px;
+    left: -4px;
+  }
+
+  .focus-bracket:hover::after {
+    bottom: -4px;
+    right: -4px;
+  }
+
+  #directors-loupe {
+    display: none !important;
   }
 }
